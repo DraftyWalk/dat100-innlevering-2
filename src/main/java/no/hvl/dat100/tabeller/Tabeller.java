@@ -13,7 +13,7 @@ public class Tabeller {
 	public static String tilStreng(int[] tabell) {
        String word = "[";
         for (int i = 0; i < tabell.length; i++) {
-            word+=tabell[i];
+            word += tabell[i];
             if (i <tabell.length-1) {
                 word+=",";
             }
